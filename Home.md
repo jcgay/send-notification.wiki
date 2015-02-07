@@ -18,3 +18,5 @@ This file should contains properties in the form: `key` = `value`.
 - [notify-send](https://github.com/jcgay/send-notification/wiki/notify-send)
 - [Notification Center](https://github.com/jcgay/send-notification/wiki/terminal-notifier)
 - [System Tray](https://github.com/jcgay/send-notification/wiki/System-tray)
+- [notifu](https://github.com/jcgay/send-notification/wiki/notifu)
+- [Kdialog](https://github.com/jcgay/send-notification/wiki/kdialog)
