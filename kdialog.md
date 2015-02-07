@@ -5,6 +5,6 @@
 
 ## Kdialog configuration
 
-In `$HOME/.send-notification`, use :
+In your configuration file, use:
 
 - `notifier.kdialog.path` = Kdialog binary path (default: `kdialog`).

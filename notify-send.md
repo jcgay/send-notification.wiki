@@ -5,7 +5,7 @@
 
 ## send-notification configuration
 
-In `$HOME/.send-notification`, use :
+In your configuration file, use:
 
 - `notifier.notify-send.path` = notify-send binary path (default: `notify-send`).
 - `notifier.notify-send.timeout` = the timeout in milliseconds at which to expire the notification (default: `2s`).

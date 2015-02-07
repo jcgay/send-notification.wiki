@@ -5,7 +5,7 @@ Between init and close the application icon is displayed in the System Tray. Whe
 
 ## send-notification configuration
 
-In `$HOME/.send-notification`, use :
+In your configuration file, use:
 
 - `notifier.system-tray.wait` = Java SystemTray notification display time in second. (default: `2s`)
 

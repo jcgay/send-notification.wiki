@@ -15,7 +15,7 @@ It is also recommended to activate `Applications must register before creating n
 
 ## send-notification configuration
 
-In `$HOME/.send-notification`, use :
+In your configuration file, use:
 
 - `notifier.snarl.host` = the targeted Snarl instance, for example `192.168.1.24` (It is set to `localhost` by default).
 - `notifier.snarl.port` = Snarl listening port (set to `9887` by default)

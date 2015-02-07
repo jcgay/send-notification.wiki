@@ -5,7 +5,7 @@
 
 ## send-notification configuration
 
-In `$HOME/.send-notification`, use :
+In your configuration file, use:
 
 - `notifier.pushbullet.apikey` = api key, get your access token [here](https://www.pushbullet.com/account).
 - `notifier.pushbullet.device` = device iden, if empty, it will send a notification to all your devices

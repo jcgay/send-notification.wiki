@@ -5,6 +5,6 @@
 
 ## notifu configuration
 
-In `$HOME/.send-notification`, use :
+In your configuration file, use:
 
 - `notifier.notifu.path` = notifu binary path (default: `notifu64`).

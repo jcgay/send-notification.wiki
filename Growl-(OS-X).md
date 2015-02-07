@@ -11,7 +11,7 @@ A password can be set in `Server Password`.
 
 ## send-notification configuration
 
-In `$HOME/.send-notification`, use :
+In your configuration file, use:
 
 - `notifier.growl.host` = the targeted Growl instance, for example `192.168.1.24` (It is set to `localhost` by default).
 - `notifier.growl.port` = listening port (`23053` by default).
