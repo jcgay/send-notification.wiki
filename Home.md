@@ -7,7 +7,7 @@ A toolbox in `Java` to send notifications.
 Notifiers can be configured by creating the file `$HOME/.send-notification`.  
 This file should contains properties in the form: `key` = `value`.
 
-- `notifier.implementation` = which implementation to use. (`growl`, `Notification Center`, `notify send`, `system tray`, `snarl`, `pushbullet`).
+- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`).
 
 #Notifiers Configuration
 
