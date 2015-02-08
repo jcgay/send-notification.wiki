@@ -1,6 +1,6 @@
 #System Tray
 
-Between init and close the application icon is displayed in the System Tray. When a notification is sent the icon changed and a popup is displayed.  
+While the application is running an icon is displayed in the System Tray. When a notification is sent the icon changes and a popup is displayed.  
 ![System Tray success](http://jeanchristophegay.com/images/notifier.system.tray_.success.png)  ![System Tray fail](http://jeanchristophegay.com/images/notifier.system.tray_.fail_.png)
 
 ## send-notification configuration
