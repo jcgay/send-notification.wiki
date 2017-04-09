@@ -7,7 +7,7 @@ A toolbox in `Java` to send notifications.
 Notifiers can be configured by creating the file `$HOME/.send-notification`.  
 This file should contains properties in the form: `key` = `value`.
 
-- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `simplenc` `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`, `anybar`, `toaster`).
+- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `simplenc` `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`, `anybar`, `toaster`, `notify`).
 
 ## Default notifiers
 
@@ -22,14 +22,14 @@ OS X:
 Linux:
 
 - Kdialog,
-- notify-send,
+- notify-send
 - System Tray
 
 Windows:
 
-- Snarl,
-- Growl,
-- Toaster,
+- Snarl
+- Growl
+- Toaster
 - System Tray
 
 # Use multiple notifiers
@@ -55,3 +55,4 @@ It is handy when you launch a long process and know that you may not be in front
 - [Kdialog](https://github.com/jcgay/send-notification/wiki/kdialog)
 - [AnyBar](https://github.com/jcgay/send-notification/wiki/anybar)
 - [Toaster](https://github.com/jcgay/send-notification/wiki/toaster)
+- [Notify](https://github.com/jcgay/send-notification/wiki/notify)
