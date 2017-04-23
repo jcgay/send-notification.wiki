@@ -1,4 +1,4 @@
-#send-notification
+# send-notification
 
 A toolbox in `Java` to send notifications.
 
@@ -32,7 +32,7 @@ Windows:
 - Toaster,
 - System Tray
 
-#Use multiple notifiers
+# Use multiple notifiers
 
 You can choose to send notification to multiple notifiers at once using:
 
@@ -41,7 +41,7 @@ You can choose to send notification to multiple notifiers at once using:
 In this case, `growl` will always be used and `pushbullet` can be activated when passing property `notifyAll` to the JVM.  
 It is handy when you launch a long process and know that you may not be in front your computer anymore when the process should ends.
 
-#Notifiers Configuration
+# Notifiers Configuration
 
 - [Growl (Windows)](https://github.com/jcgay/send-notification/wiki/Growl-\(Windows\))
 - [Growl (OS X)](https://github.com/jcgay/send-notification/wiki/Growl-\(OS-X\))
