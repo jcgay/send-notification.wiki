@@ -1,4 +1,4 @@
-#notifu
+# notifu
 
 ![notifu success](http://jeanchristophegay.com/images/notifier.notifu.success.png)
 ![notifu fail](http://jeanchristophegay.com/images/notifier.notifu.fail.png)

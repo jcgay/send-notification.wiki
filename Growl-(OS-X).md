@@ -1,4 +1,4 @@
-#Growl for OSX
+# Growl for OSX
 
 ![Growl success](http://jeanchristophegay.com/images/notifier.growl_.success.png)  ![Growl fail](http://jeanchristophegay.com/images/notifier.growl_.fail_.png)
 

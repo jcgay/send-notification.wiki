@@ -1,4 +1,4 @@
-#AnyBar
+# AnyBar
 
 ![anybar](http://jeanchristophegay.com/images/notifier.anybar.png)
 ![anybar maven](http://jeanchristophegay.com/images/notifier.anybar_maven.png)

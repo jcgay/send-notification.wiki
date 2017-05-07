@@ -1,4 +1,4 @@
-#notification-center (AppleScript)
+# notification-center (AppleScript)
 
 ![terminal-notifier](http://jeanchristophegay.com/images/notifier.simplenc.thumbnail.png)
 

@@ -1,4 +1,4 @@
-#Growl for Windows
+# Growl for Windows
 
 ## Growl configuration
 

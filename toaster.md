@@ -1,4 +1,4 @@
-#toaster
+# toaster
 
 ![toaster](http://jeanchristophegay.com/images/notifier.toaster.success.png) ![toaster-fail](http://jeanchristophegay.com/images/notifier.toaster.failure.png)
 
@@ -6,7 +6,7 @@
 
 Need to have [toaster](https://github.com/nels-o/toaster) installed.
 
-## send-notification configuration
+## Configuration
 
 In your configuration file, use:
 

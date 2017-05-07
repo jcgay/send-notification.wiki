@@ -1,4 +1,4 @@
-#Snarl
+# Snarl
 
 ![Snarl](http://jeanchristophegay.com/images/notifier.snarl.success.png)  ![Snarl fail](http://jeanchristophegay.com/images/notifier.snarl.failure.png)
 
