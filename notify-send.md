@@ -7,7 +7,7 @@
 
 On Ubuntu/Debian: `sudo apt-get install libnotify-bin`
 
-## send-notification configuration
+## notify-send configuration
 
 In your configuration file, use:
 
